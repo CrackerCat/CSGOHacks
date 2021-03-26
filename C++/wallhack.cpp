@@ -11,18 +11,20 @@ int main() {
 	
 	int csgo = MemClass.get_process(L"csgo.exe");
 	val.module = MemClass.get_module(csgo, L"client.dll");
-	val.player = MemClass.read<DWORD>(val.module + offsets.player);
+	std::cout << "Process found: " << csgo << ", Client module: " << val.module;
 
-	if(val.player == NULL)
-		while(val.player == NULL)
-			val.player = MemClass.read<DWORD>(val.module + offsets.player);
+	val.player = MemClass.read<uint32_t>(val.module + offsets.player);
+	while(val.player == NULL)
+		val.player = MemClass.read<uint32_t>(val.module + offsets.player);
+
+
 
 	while (true) {
-		DWORD glowObject = MemClass.read<DWORD>(val.module + offsets.glowObjectManager);
+		uint32_t glowObject = MemClass.read<uint32_t>(val.module + offsets.glowObjectManager);
 		int myTeam = MemClass.read<int>(val.player + offsets.team);
 
 		for (short int i = 0; i < 64; i++) {
-			DWORD entity = MemClass.read<DWORD>(val.module + offsets.entityList + (i * 0x10));
+			uint32_t entity = MemClass.read<uint32_t>(val.module + offsets.entityList + (i * 0x10));
 			if (entity != NULL) {
 
 				int entityTeam = MemClass.read<int>(entity + offsets.team);

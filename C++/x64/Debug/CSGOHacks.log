@@ -1,19 +1,21 @@
-﻿  wallhack.cpp
+﻿  bhop.cpp
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\bhop.cpp(12,11): warning C4244: 'initializing': conversion from 'uintptr_t' to 'int', possible loss of data
+  wallhack.cpp
 F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(12,11): warning C4244: 'initializing': conversion from 'uintptr_t' to 'int', possible loss of data
-F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(13,34): warning C4244: '=': conversion from 'uintptr_t' to 'DWORD', possible loss of data
-F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(34,73): warning C4305: 'argument': truncation from 'double' to 'val'
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(36,73): warning C4305: 'argument': truncation from 'double' to 'val'
           with
           [
               val=float
           ]
-F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(36,80): warning C4244: 'argument': conversion from 'double' to 'val', possible loss of data
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(38,80): warning C4244: 'argument': conversion from 'double' to 'val', possible loss of data
           with
           [
               val=float
           ]
-F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(37,74): warning C4244: 'argument': conversion from 'double' to 'val', possible loss of data
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(39,74): warning C4244: 'argument': conversion from 'double' to 'val', possible loss of data
           with
           [
               val=float
           ]
+  Generating Code...
   CSGOHacks.vcxproj -> F:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
