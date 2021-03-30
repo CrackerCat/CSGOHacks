@@ -40,9 +40,9 @@ int main() {
 					MemClass.write<float>(glowObject + ((glowIndex * 0x38) + 0x10), 1);
 				}
 				MemClass.write<bool>(glowObject + ((glowIndex * 0x38) + 0x24), true);
+				MemClass.write<bool>(glowObject + ((glowIndex * 0x38) + 0x25), false);
 			}
 		}
-		Sleep(1);
 	}
 	
 	return 0;

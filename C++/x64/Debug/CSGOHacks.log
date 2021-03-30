@@ -1,6 +1,4 @@
-﻿  bhop.cpp
-F:\Ainyava\Work\w\Repos\CSGOHacks\C++\bhop.cpp(12,11): warning C4244: 'initializing': conversion from 'uintptr_t' to 'int', possible loss of data
-  wallhack.cpp
+﻿  wallhack.cpp
 F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(12,11): warning C4244: 'initializing': conversion from 'uintptr_t' to 'int', possible loss of data
 F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(36,73): warning C4305: 'argument': truncation from 'double' to 'val'
           with
@@ -17,5 +15,4 @@ F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(39,74): warning C4244: 'argum
           [
               val=float
           ]
-  Generating Code...
   CSGOHacks.vcxproj -> F:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
