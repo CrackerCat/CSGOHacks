@@ -21,6 +21,9 @@
     <ClCompile Include="MemMan.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="bhop.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -30,6 +33,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="csgo.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="wallhack.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="bhop.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

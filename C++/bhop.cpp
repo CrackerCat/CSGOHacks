@@ -1,30 +1,31 @@
-#include <Windows.h>
 #include <iostream>
+#include <Windows.h>
 #include "MemMan.h"
 #include "csgo.hpp"
+#include "bhop.h"
 
 using namespace std;
 using namespace hazedumper::netvars;
 using namespace hazedumper::signatures;
 
-int bhop() {
+bool bhopIsOn = true;
 
-	MemMan MemClass;
+bool isPlayerMoving() {
+	PlayerVector playerVec = MemClass.read<PlayerVector>(player + m_vecVelocity);
+	return playerVec.x + playerVec.y + playerVec.z != 0;
+}
 
-	int proc = MemClass.get_process(L"csgo.exe");
-	uintptr_t module = MemClass.get_module(proc, L"client.dll");
-
-	uintptr_t player = NULL;
-	while(player == NULL)
-		player = MemClass.read<uintptr_t>(module + dwLocalPlayer);
-
-	while (true) {
-		int flag = MemClass.read<BYTE>(m_fFlags);
-		if (GetAsyncKeyState(VK_SPACE) && flag & (1 << 0)) {
-			MemClass.write<uintptr_t>(module + dwForceJump, 6);
-		}
-		Sleep(1);
+void handleBhop() {
+	if (GetAsyncKeyState(VK_NUMPAD1) & 1) {
+		bhopIsOn = !bhopIsOn;
 	}
-	
-	return 0;
+
+	if (bhopIsOn) {
+		if (isPlayerMoving()) {
+			int flag = MemClass.read<int>(player + m_fFlags);
+			if (flag & 1 && GetAsyncKeyState(VK_SPACE)) {
+				MemClass.write<int>(module + dwForceJump, 6);
+			}
+		}
+	}
 }
