@@ -1,26 +1,27 @@
 #include <Windows.h>
 #include <iostream>
 #include "MemMan.h"
-#include "Offset.h"
+#include "csgo.hpp"
+
+using namespace std;
+using namespace hazedumper::netvars;
+using namespace hazedumper::signatures;
 
 int bhop() {
 
 	MemMan MemClass;
-	offset offsets;
-	variables val;
 
 	int proc = MemClass.get_process(L"csgo.exe");
-	val.module = MemClass.get_module(proc, L"client.dll");
+	uintptr_t module = MemClass.get_module(proc, L"client.dll");
 
-	val.player = MemClass.read<uintptr_t>(val.module + offsets.player);
-	if(val.player == NULL)
-		while(val.player == NULL)
-			val.player = MemClass.read<uintptr_t>(val.module + offsets.player);
+	uintptr_t player = NULL;
+	while(player == NULL)
+		player = MemClass.read<uintptr_t>(module + dwLocalPlayer);
 
 	while (true) {
-		int flag = MemClass.read<BYTE>(val.player+offsets.flags);
+		int flag = MemClass.read<BYTE>(m_fFlags);
 		if (GetAsyncKeyState(VK_SPACE) && flag & (1 << 0)) {
-			MemClass.write<uintptr_t>(val.module + offsets.jump, 6);
+			MemClass.write<uintptr_t>(module + dwForceJump, 6);
 		}
 		Sleep(1);
 	}

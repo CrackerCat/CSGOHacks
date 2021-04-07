@@ -29,7 +29,7 @@
     <ClInclude Include="MemMan.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Offset.h">
+    <ClInclude Include="csgo.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

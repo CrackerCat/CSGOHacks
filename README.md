@@ -33,4 +33,4 @@ to report problems or post ideas make an issue.
 3. Run hack with `python wallhack.py` or just double click in windows.
 
 #### C++
-2. Compile abd Run code in Visual Studio or feel free to use your favorite compiler.
+2. Compile and Run code in Visual Studio or feel free to use your favorite compiler.
