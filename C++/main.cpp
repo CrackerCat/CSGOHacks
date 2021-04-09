@@ -1,9 +1,9 @@
 #include <iostream>
 #include <Windows.h>
-#include "MemMan.h"
+#include "MemMan.hpp"
 #include "csgo.hpp"
-#include "wallhack.h"
-#include "bhop.h"
+#include "wallhack.hpp"
+#include "bhop.hpp"
 
 using namespace std;
 using namespace hazedumper::netvars;

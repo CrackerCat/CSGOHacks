@@ -29,16 +29,16 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="MemMan.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="csgo.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="wallhack.h">
+    <ClInclude Include="bhop.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="bhop.h">
+    <ClInclude Include="MemMan.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="wallhack.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

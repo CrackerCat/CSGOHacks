@@ -1,7 +1,7 @@
 #include <Windows.h>
-#include "MemMan.h"
+#include "MemMan.hpp"
 #include "csgo.hpp"
-#include "wallhack.h"
+#include "wallhack.hpp"
 
 using namespace hazedumper::netvars;
 using namespace hazedumper::signatures;

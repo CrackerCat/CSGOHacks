@@ -146,10 +146,10 @@
     <ClCompile Include="wallhack.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="bhop.h" />
+    <ClInclude Include="bhop.hpp" />
     <ClInclude Include="csgo.hpp" />
-    <ClInclude Include="MemMan.h" />
-    <ClInclude Include="wallhack.h" />
+    <ClInclude Include="MemMan.hpp" />
+    <ClInclude Include="wallhack.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -1,6 +1,6 @@
 #pragma once
 #include <Windows.h>
-#include "MemMan.h"
+#include "MemMan.hpp"
 
 struct GlowStruct {
 	BYTE base[4];

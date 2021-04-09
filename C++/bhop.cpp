@@ -1,8 +1,8 @@
 #include <iostream>
 #include <Windows.h>
-#include "MemMan.h"
+#include "MemMan.hpp"
 #include "csgo.hpp"
-#include "bhop.h"
+#include "bhop.hpp"
 
 using namespace std;
 using namespace hazedumper::netvars;
