@@ -143,12 +143,14 @@
     <ClCompile Include="bhop.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="MemMan.cpp" />
+    <ClCompile Include="triggerbot.cpp" />
     <ClCompile Include="wallhack.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bhop.hpp" />
     <ClInclude Include="csgo.hpp" />
     <ClInclude Include="MemMan.hpp" />
+    <ClInclude Include="triggerbot.hpp" />
     <ClInclude Include="wallhack.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

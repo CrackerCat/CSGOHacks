@@ -16,7 +16,7 @@ bool isPlayerMoving() {
 }
 
 void handleBhop() {
-	if (GetAsyncKeyState(VK_NUMPAD1) & 1) {
+	if (GetAsyncKeyState(VK_F2) & 1) {
 		bhopIsOn = !bhopIsOn;
 	}
 

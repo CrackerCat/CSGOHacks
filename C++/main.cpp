@@ -3,6 +3,7 @@
 #include "MemMan.hpp"
 #include "csgo.hpp"
 #include "wallhack.hpp"
+#include "triggerbot.hpp"
 #include "bhop.hpp"
 
 using namespace std;
@@ -31,6 +32,7 @@ int main() {
 	while (true) {
 		handleGlow();
 		handleBhop();
+		handleTriggerBot();
 	}
 
 	return 0;

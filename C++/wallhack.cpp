@@ -16,7 +16,7 @@ void handleBrightness() {
 }
 
 void handleGlow() {
-	if (GetAsyncKeyState(VK_NUMPAD0) & 1) {
+	if (GetAsyncKeyState(VK_F1) & 1) {
 		espIsOn = !espIsOn;
 	}
 
