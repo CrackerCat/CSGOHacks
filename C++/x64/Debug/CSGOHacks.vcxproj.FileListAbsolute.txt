@@ -1,2 +1,4 @@
 F:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
 F:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.pdb
+G:\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
+G:\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.pdb

@@ -23,7 +23,7 @@ void handleBhop() {
 	if (bhopIsOn) {
 		if (isPlayerMoving()) {
 			int flag = MemClass.read<int>(player + m_fFlags);
-			if (flag & 1 && GetAsyncKeyState(VK_SPACE)) {
+			if ( flag & (1 << 0) && GetAsyncKeyState(VK_SPACE)) {
 				MemClass.write<int>(module + dwForceJump, 6);
 			}
 		}
