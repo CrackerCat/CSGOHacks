@@ -1,8 +1,12 @@
 ﻿  bhop.cpp
   main.cpp
+  MemMan.cpp
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\MemMan.cpp(29,52): warning C4244: 'argument': conversion from 'uintptr_t' to 'DWORD', possible loss of data
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\MemMan.cpp(38,85): warning C4244: 'argument': conversion from 'uintptr_t' to 'DWORD', possible loss of data
   triggerbot.cpp
   wallhack.cpp
-E:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(50,38): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-E:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(51,32): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(50,38): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\wallhack.cpp(51,32): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
   Generating Code...
-  CSGOHacks.vcxproj -> E:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
+F:\Ainyava\Work\w\Repos\CSGOHacks\C++\MemMan.cpp(34): warning C4715: 'MemMan::get_process': not all control paths return a value
+  CSGOHacks.vcxproj -> F:\Ainyava\Work\w\Repos\CSGOHacks\C++\x64\Debug\CSGOHacks.exe
