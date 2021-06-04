@@ -22,7 +22,7 @@ uintptr_t MemMan::get_process(const wchar_t* proc)
 
 	do
 	{
-		if (!_wcsicmp(pEntry.szExeFile, proc))
+		if (!_wcsicmp(reinterpret_cast<const wchar_t *>(pEntry.szExeFile), proc))
 		{
 			process = pEntry.th32ProcessID;
 			CloseHandle(hProcessId);
@@ -41,7 +41,7 @@ uintptr_t MemMan::get_module(uintptr_t procId, const wchar_t* modName)
 
 	do
 	{
-		if (!_wcsicmp(mEntry.szModule, modName))
+		if (!_wcsicmp(reinterpret_cast<const wchar_t *>(mEntry.szModule), modName))
 		{
 			CloseHandle(hModule);
 			return (uintptr_t)mEntry.hModule;
